@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Courses</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="sidebar">
+<h2>Study Planner</h2>
+<a href="dashboard.html">Dashboard</a>
+<a href="courses.html" class="active">Courses</a>
+<a href="deadlines.html">Deadlines</a>
+<a href="availability.html">Availability</a>
+<a href="statistics.html">Statistics</a>
+
+</div>
+
+<div class="main">
+
+<h1>Courses</h1>
+
+<div class="card">
+
+<input id="courseName" placeholder="Course Name">
+<input id="hours" placeholder="Credit Hours">
+
+<button onclick="addCourse()">Add Course</button>
+
+<table id="table">
+<tr>
+<th>Course</th>
+<th>Hours</th>
+<th>Actions</th>
+</tr>
+</table>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

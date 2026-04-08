@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>log in</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body class="auth-page">
+
+
+<div class="container" id="main-container">
+
+<input type="checkbox" id="toggle">
+
+<!-- LOGIN -->
+<div class="form-box login">
+<h2>Login</h2>
+<input type="text" id="login-username" placeholder="Username" required>
+<input type="password" placeholder="Password" required>
+<button id="loginBtn">Login</button>
+<p>
+Don't have an account?
+<a href="singUp.html">Sign Up</a><!--عدلت هنا عشان يروح لصفحه لحال -->
+
+</p>
+</div>
+
+<!-- SIGN UP حذفتها من هنا وحطيت لها صفحه خاصه فيها -->
+
+
+<!-- BLUE SIDE -->
+
+<div class="side">
+<div class="text login-text">
+<h2>WELCOME BACK!</h2>
+<p>We are happy to see you again.</p>
+</div>
+
+</div>
+</div>
+
+
+<script>
+// عند الضغط على Login (عدلت هنا على حق دانا )
+document.getElementById('loginBtn').addEventListener('click', function(){
+
+const username = document.getElementById('login-username').value;
+
+if(username === ""){
+alert("Please enter username");
+return;
+}
+
+window.location.href = "dashboard.html";
+
+});
+
+// عند الضغط على Register (عدلت هنا على حق دانا )
+document.getElementById('registerBtn').addEventListener('click', function(){
+
+alert("Registration Successful!");
+
+location.reload();
+
+});
+
+</script>
+
+</body>
+</html>

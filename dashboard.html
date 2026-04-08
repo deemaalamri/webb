@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="sidebar">
+<h2>Study Planner</h2>
+<a href="dashboard.html" class="active">Dashboard</a>
+<a href="courses.html">Courses</a>
+<a href="deadlines.html">Deadlines</a>
+<a href="availability.html">Availability</a>
+<a href="statistics.html">Statistics</a>
+<a href="login.html">Logout</a>
+
+
+</div>
+
+<div class="main">
+
+<h1>Dashboard</h1>
+
+<div class="card">
+  <h3>Welcome Student</h3>
+  <p>This system helps you organize your study schedule.</p>
+</div>
+
+<div class="card">
+  <h3>Quick Access</h3>
+  <p>Add courses, manage deadlines and track your study progress.</p>
+</div>
+
+<div class="weekly-plan-box">
+  <h2>Weekly Plan</h2>
+  <button onclick="generateWeeklyPlan()">Generate Plan</button>
+  <div id="weeklyPlan"></div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
